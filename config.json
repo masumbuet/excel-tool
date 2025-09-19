@@ -1,0 +1,15 @@
+{
+  "input_file": "input/gicc_madrassah_registration.xlsx",
+  "output_file": "output/gicc_madrassah_registration_processed.xlsx",
+  "sheet_name": null,
+  "columns": [
+    "CHILDS FIRST NAME",
+    "CHILDS LAST NAME",
+    "GRADE"
+  ],
+  "sorting_columns": [
+    "GRADE",
+    "CHILDS FIRST NAME",
+    "CHILDS LAST NAME"
+  ]
+}
